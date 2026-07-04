@@ -1,0 +1,10 @@
+CHEATSHEET.md
+target/
+*.class
+
+.idea/
+*.iml
+
+.vscode/
+
+*.log
